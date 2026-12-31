@@ -37,8 +37,27 @@ The terminal and the browser talk to one service on your machine.
 ## What leaves your machine
 
 Only what a feature you use needs: your requests and the parts of your repository a task reads go to
-the model provider you connected (nothing, with a local model), and what an MCP server's tools are given
+the model provider you connected (with a local model, that stays on your machine), and what an MCP server's tools are given
 goes to that server. There is no telemetry. See [Privacy](../PRIVACY.md).
+
+## Limits
+
+- **Your project's commands run with your permissions.** Your tests and build can reach the network, and
+  files outside the repository. The isolated copy keeps changes away from your files until you accept
+  them; it isn't a sandbox. Only use mini-AlbertCode with repositories whose commands you would run
+  yourself.
+- **Instructions hidden in content the agent reads**, such as a file, a web page or an MCP server's
+  answer, may try to steer it. Read the plan and the diff before you approve them.
+- **Your model provider's handling of your data** is covered by that provider's terms.
+
+## Responsible use
+
+AlbertCode SWE is intended for use with information and systems that users are authorised to access.
+Users are responsible for complying with applicable privacy, security, intellectual property and
+organisational requirements.
+
+Users should avoid processing confidential, classified, restricted or sensitive information without
+appropriate authorisation, safeguards and approved infrastructure.
 
 ## Reporting a problem
 
