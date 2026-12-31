@@ -1,7 +1,9 @@
 # Contributing
 
-Thank you for helping. mini-AlbertCode SWE Agent is a proprietary product, but what makes it easy to
-install and use lives here in the open, and contributions to it are welcome.
+Thank you for helping. mini-AlbertCode is part of AlbertCode SWE, an independent personal research and
+software engineering project by Huy Nguyen ([Project Independence](README.md#project-independence)).
+mini-AlbertCode SWE Agent is proprietary software, but what makes it easy to install and use lives here
+in the open, and contributions to it are welcome.
 
 ## What you can contribute
 
@@ -45,7 +47,8 @@ The same checks run automatically on every pull request.
 
 - API keys, tokens, passwords or other credentials, even expired ones;
 - private source code, internal URLs, or anything from a private repository;
-- personal information about anyone else.
+- personal information about anyone else;
+- confidential, classified or restricted information, or anything you aren't authorised to share.
 
 If you commit one by mistake, tell us in the pull request. Deleting the file isn't enough, because
 it stays in Git history.

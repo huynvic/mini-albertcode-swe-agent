@@ -1,7 +1,8 @@
 # Privacy
 
 mini-AlbertCode SWE Agent runs on your machine. **It collects no telemetry, no analytics and no usage
-data, and it has no account to sign in to.** Nothing about you or your code is sent to its makers.
+data, and it has no account to sign in to.** Nothing about you or your code is sent to its
+developer, Huy Nguyen.
 
 ## Where your data goes
 
@@ -16,7 +17,7 @@ Data leaves your machine only where a feature you use needs it:
 
 Each provider and service handles what it receives under its own terms. Read your model provider's
 data-use policy before sending it private code. If you want no code to leave your machine, use a
-local model.
+local model, and don't add MCP servers that run elsewhere.
 
 ## What is kept on your machine
 

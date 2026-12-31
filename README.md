@@ -28,6 +28,8 @@
 <a href="https://github.com/huynvic/mini-albertcode-swe-agent/issues/new/choose">Issues</a>
 </h3>
 
+<p><b>AlbertCode SWE</b> is an independent personal AI research and software engineering project created by Huy Nguyen in Australia, exploring autonomous coding agents, governed autonomy, software verification and human-in-the-loop artificial intelligence. mini-AlbertCode SWE Agent is its second agent.</p>
+
 <br>
 
 <picture>
@@ -69,7 +71,8 @@
 **Reference**<br>
 [Troubleshooting](#troubleshooting)<br>
 [Privacy and security](#privacy-and-security)<br>
-[Documentation](#documentation) · [FAQ](#faq)
+[Documentation](#documentation) · [FAQ](#faq)<br>
+[Project Independence](#project-independence)
 
 </td>
 </tr>
@@ -98,6 +101,11 @@ SHA-256 checksum. The installer then checks your machine, shows what it found an
 asks `Proceed? [Y/N]` before it changes anything. It installs everything mini-AlbertCode needs,
 including Python, for your user only. No pip, virtual environments or PATH editing. It takes a minute
 or two.
+
+mini-AlbertCode SWE Agent is currently available without a platform access fee. Users independently
+configure their preferred AI model providers through the Bring Your Own Key (BYOK) approach.
+Third-party provider charges may apply. AI output can be wrong: review and test every change before you
+accept it.
 
 > [!TIP]
 > When it finishes, **open a new terminal**, then check it:
@@ -704,7 +712,7 @@ Linux, `%LOCALAPPDATA%\mini-albertcode-installer\install.log` on Windows.
 <td width="50%" valign="top">
 
 **Your code** goes only to the model provider you choose, and to MCP servers you add. With a local
-model, it never leaves your machine.
+model and no outside servers, it stays on your machine.
 
 **No telemetry and no account.**
 
@@ -723,6 +731,18 @@ needs this installation's access token.
 
 See the [security model](docs/security.md) and [PRIVACY.md](PRIVACY.md). To report a vulnerability,
 follow [SECURITY.md](SECURITY.md).
+
+### Responsible use
+
+AlbertCode SWE is intended for use with information and systems that users are authorised to access.
+Users are responsible for complying with applicable privacy, security, intellectual property and
+organisational requirements.
+
+Users should avoid processing confidential, classified, restricted or sensitive information without
+appropriate authorisation, safeguards and approved infrastructure.
+
+Commands you approve, and your project's own tests and builds, run with your permissions: the isolated
+copy keeps changes away from your files, but it isn't a sandbox.
 
 <br>
 
@@ -771,7 +791,7 @@ name.
 
 <br>
 
-No. mini-AlbertCode SWE Agent is a proprietary product. This repository is open: its installer
+No. mini-AlbertCode SWE Agent is proprietary software. This repository is open: its installer
 scripts and its documentation welcome contributions. See [the FAQ](docs/faq.md).
 
 </details>
@@ -781,8 +801,9 @@ scripts and its documentation welcome contributions. See [the FAQ](docs/faq.md).
 
 <br>
 
-You use your own model provider account, or a free local model. mini-AlbertCode doesn't charge for model
-usage.
+mini-AlbertCode SWE Agent is currently available without a platform access fee. Users independently
+configure their preferred AI model providers through the Bring Your Own Key (BYOK) approach.
+Third-party provider charges may apply. You can also use a local model.
 
 </details>
 
@@ -803,6 +824,28 @@ usage.
 **If mini-AlbertCode saves you time, a ⭐ helps other developers find it.**
 
 </div>
+
+<br>
+
+## Project Independence
+
+AlbertCode SWE is an independent personal project developed by Huy Nguyen in his private capacity.
+
+Development is undertaken during personal time, using personally owned equipment and privately
+funded resources.
+
+The project is pursued as a personal interest in artificial intelligence, software engineering,
+independent research, technical experimentation and knowledge sharing.
+
+AlbertCode SWE is developed independently of the creator's professional employment. It does not
+represent the views, policies, activities or official position of any employer, government agency or
+institution.
+
+No employer or institutional affiliation, endorsement, sponsorship or authorisation is expressed or
+implied.
+
+All published technical findings, implementations, experiments and evaluations are attributable to
+the individual creator unless otherwise acknowledged.
 
 <br>
 

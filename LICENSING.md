@@ -16,6 +16,7 @@ packages attached to this repository's releases, and everything they install.
 
 - Its source code is not in this repository.
 - It is not covered by the Apache License, CC BY 4.0, or any other licence in this repository.
+- It is currently available without a platform access fee.
 - It is distributed under its own terms. Copyright © 2026 Huy Nguyen. All rights reserved.
 
 ## Contributions

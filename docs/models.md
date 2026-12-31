@@ -89,5 +89,5 @@ albert-mini models test openrouter:some/model
 ## Local models
 
 Start your model server (Ollama, LM Studio, llama.cpp's server), then connect **Local server** and give
-its address. Nothing leaves your machine. A local model must support tool calling to make changes; the
+its address. What the model reads stays on your machine. A local model must support tool calling to make changes; the
 `models test` command shows whether it does.

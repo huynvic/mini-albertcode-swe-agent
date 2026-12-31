@@ -5,7 +5,7 @@
 **Please don't report security problems in public issues or discussions.**
 
 Report them privately through GitHub: open the repository's **Security** tab and choose
-**Report a vulnerability**. Only the maintainers can see the report.
+**Report a vulnerability**. Only the maintainer can see the report.
 
 Please include:
 
@@ -16,6 +16,9 @@ Please include:
 Never include real keys, tokens or private code in a report. A redacted example is enough.
 
 ## What to expect
+
+mini-AlbertCode is part of AlbertCode SWE, an independent personal project maintained by Huy Nguyen in
+personal time.
 
 - We acknowledge reports within five working days.
 - We keep you informed while we investigate and fix the problem.
@@ -45,6 +48,5 @@ Out of scope:
 
 ## How this repository is kept clean
 
-Every change to this repository is scanned for credentials and private material before it is
-published ([scripts/release_gate.py](scripts/release_gate.py)), and GitHub secret scanning and
-dependency alerts are enabled.
+Every change to this repository is scanned for credentials and private material by
+[scripts/release_gate.py](scripts/release_gate.py), which also runs on every pull request.

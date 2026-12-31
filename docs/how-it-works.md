@@ -85,5 +85,5 @@ idle.
 ## What the model sees
 
 Your requests, the parts of your repository a task reads, and the files you attach, sent to the model
-provider you connected. With a local model, nothing leaves your machine. There is no telemetry. See
+provider you connected. With a local model, and no web search or outside MCP servers, nothing leaves your machine. There is no telemetry. See
 [Privacy](../PRIVACY.md) and [Security](security.md).
